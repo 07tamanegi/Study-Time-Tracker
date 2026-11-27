@@ -18,6 +18,7 @@
 | ---- | ---- |
 | token | YOUR_API_TOKEN |
 | action | (行動) |
+
 ACTIONには以下が設定できます：
 - start:勉強開始
 - stop:勉強終了
@@ -36,6 +37,7 @@ ACTIONには以下が設定できます：
 | subject | (教科) |
 | content | (勉強内容) |
 | material | (教材名) |
+
 「入力を要求」を使うと実行時に教科や勉強内容を入力できます
 
 ## 4.勉強終了
@@ -49,6 +51,7 @@ ACTIONには以下が設定できます：
 | ---- | ---- |
 | token | YOUR_API_TOKEN |
 | action | today |
+
 レスポンス例
 ```
 {
