@@ -1,6 +1,6 @@
 # Study-Time-Tracker
 
-Google Sheets, Google Apps Scriptを利用した勉強時間管理システムのAPIです
+Google Sheets, Google Apps Scriptを利用した勉強時間管理APIです
 
 ## 機能
 - 勉強時間の開始・記録
